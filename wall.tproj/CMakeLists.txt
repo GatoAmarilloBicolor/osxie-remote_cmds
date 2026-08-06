@@ -1,6 +1,6 @@
 project(wall)
 
-add_darling_executable(wall
+add_osxie_executable(wall
 	ttymsg.c
 	wall.c
 )
@@ -17,5 +17,5 @@ target_link_options(wall PRIVATE
 	-Wl,-dead_strip
 )
 
-install(TARGETS wall DESTINATION libexec/darling/usr/bin)
-install(FILES wall.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(TARGETS wall DESTINATION libexec/osxie/usr/bin)
+install(FILES wall.1 DESTINATION libexec/osxie/usr/share/man/man1)

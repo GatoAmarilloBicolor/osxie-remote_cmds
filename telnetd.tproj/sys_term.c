@@ -423,7 +423,7 @@ spcset(int func, cc_t *valp, cc_t **valpp)
  * Returns the file descriptor of the opened pty.
  */
 char alpha[] = "0123456789abcdefghijklmnopqrstuv";
-#ifdef DARLING
+#if defined(DARLING) || defined(OSXIE)
 // Apple should have this too...
 extern
 #endif

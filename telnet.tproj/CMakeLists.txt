@@ -13,7 +13,7 @@ set(telnet_sources
 	utilities.c
 )
 
-add_darling_executable(telnetexe ${telnet_sources})
+add_osxie_executable(telnetexe ${telnet_sources})
 set_target_properties(telnetexe PROPERTIES OUTPUT_NAME telnet)
 
 target_link_libraries(telnetexe
@@ -49,6 +49,6 @@ target_link_options(telnetexe PRIVATE
 	-Wl,-pie
 )
 
-install(TARGETS telnetexe DESTINATION libexec/darling/usr/bin)
-install(FILES telnet.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(TARGETS telnetexe DESTINATION libexec/osxie/usr/bin)
+install(FILES telnet.1 DESTINATION libexec/osxie/usr/share/man/man1)
 

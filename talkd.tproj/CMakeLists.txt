@@ -1,6 +1,6 @@
 project(talkd)
 
-add_darling_executable(ntalkd
+add_osxie_executable(ntalkd
 	announce.c
 	print.c
 	process.c
@@ -22,6 +22,6 @@ target_link_options(ntalkd PRIVATE
 	-Wl,-pie
 )
 
-install(TARGETS ntalkd DESTINATION libexec/darling/usr/libexec)
-install(FILES ntalkd.8 DESTINATION libexec/darling/usr/share/man/man8)
-install(FILES ntalk.plist DESTINATION libexec/darling/System/Library/LaunchDaemons)
+install(TARGETS ntalkd DESTINATION libexec/osxie/usr/libexec)
+install(FILES ntalkd.8 DESTINATION libexec/osxie/usr/share/man/man8)
+install(FILES ntalk.plist DESTINATION libexec/osxie/System/Library/LaunchDaemons)

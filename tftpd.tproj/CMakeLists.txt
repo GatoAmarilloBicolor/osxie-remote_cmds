@@ -1,6 +1,6 @@
 project(tftpd)
 
-add_darling_executable(tftpd
+add_osxie_executable(tftpd
 	tftpd.c
 	../tftp.tproj/tftpsubs.c
 )
@@ -18,6 +18,6 @@ target_link_options(tftpd PRIVATE
 	-Wl,-pie
 )
 
-install(TARGETS tftpd DESTINATION libexec/darling/usr/libexec)
-install(FILES tftpd.8 DESTINATION libexec/darling/usr/share/man/man8)
-install(FILES tftp.plist DESTINATION libexec/darling/System/Library/LaunchDaemons)
+install(TARGETS tftpd DESTINATION libexec/osxie/usr/libexec)
+install(FILES tftpd.8 DESTINATION libexec/osxie/usr/share/man/man8)
+install(FILES tftp.plist DESTINATION libexec/osxie/System/Library/LaunchDaemons)

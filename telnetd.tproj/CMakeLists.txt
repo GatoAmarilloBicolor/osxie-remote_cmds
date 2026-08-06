@@ -10,7 +10,7 @@ set(telnetd_sources
 	utility.c
 )
 
-add_darling_executable(telnetd ${telnetd_sources})
+add_osxie_executable(telnetd ${telnetd_sources})
 target_link_libraries(telnetd telnet ncurses)
 
 target_compile_definitions(telnetd PRIVATE
@@ -35,7 +35,7 @@ target_link_options(telnetd PRIVATE
 	-Wl,-pie
 )
 
-install(TARGETS telnetd DESTINATION libexec/darling/usr/libexec)
-install(FILES telnetd.8 DESTINATION libexec/darling/usr/share/man/man8)
-#install(FILES telnet-darling.plist DESTINATION libexec/darling/System/Library/LaunchDaemons)
+install(TARGETS telnetd DESTINATION libexec/osxie/usr/libexec)
+install(FILES telnetd.8 DESTINATION libexec/osxie/usr/share/man/man8)
+#install(FILES telnet-osxie.plist DESTINATION libexec/osxie/System/Library/LaunchDaemons)
 

@@ -1,6 +1,6 @@
 project(tftp)
 
-add_darling_executable(tftp
+add_osxie_executable(tftp
 	main.c
 	tftp.c
 	tftpsubs.c
@@ -23,5 +23,5 @@ target_link_libraries(tftp
 	edit
 )
 
-install(TARGETS tftp DESTINATION libexec/darling/usr/libexec)
-install(FILES tftp.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(TARGETS tftp DESTINATION libexec/osxie/usr/libexec)
+install(FILES tftp.1 DESTINATION libexec/osxie/usr/share/man/man1)
